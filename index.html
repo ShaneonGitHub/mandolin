@@ -152,6 +152,9 @@
   .slot.fire{background:linear-gradient(160deg,var(--gold),var(--gold-deep));color:#2a1f08;transform:translateY(-3px) scale(1.06);box-shadow:0 6px 18px rgba(224,177,78,.4);}
   .arrow-d::before{content:"\2193";}
   .arrow-u::before{content:"\2191";}
+  .slot.chop{color:var(--rust);}
+  .slot.chop .xmark{font-size:24px;line-height:1;font-weight:700;}
+  .slot.fire.chop{background:linear-gradient(160deg,var(--rust),#8f3a1c);color:#fff;box-shadow:0 6px 18px rgba(207,90,50,.45);}
   .tempo{display:flex;align-items:center;gap:12px;margin:10px 0;}
   .tempo input[type=range]{flex:1;accent-color:var(--gold);height:24px;}
   .tempo .bpm{font-family:'Fraunces';font-weight:900;font-size:26px;color:var(--gold);min-width:74px;text-align:right;}
@@ -206,6 +209,7 @@
 </style>
 </head>
 <body>
+<audio id="silentUnlock" loop playsinline preload="auto" src="data:audio/wav;base64,UklGRuQSAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YcASAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="></audio>
 <div class="wrap">
   <header>
     <div class="kicker">A mandolin trainer</div>
@@ -219,6 +223,10 @@
     <div class="card">
       <h2>The Chord Box</h2>
       <p class="lead">Tap any chord to hear it ring. Read the dots like the neck facing you — strings G&nbsp;D&nbsp;A&nbsp;E, left to right.</p>
+      <div class="toggle-row" style="margin-bottom:12px;">
+        <button class="togg on" id="shapeOpen">Open shapes</button>
+        <button class="togg" id="shapeChop">Chop shapes</button>
+      </div>
       <div class="chord-grid" id="chordGrid"></div>
       <div class="divider"></div>
       <p class="tip"><b>Reading the box:</b> a hollow circle above the nut = play that course open. A gold dot with a number = press there with finger 1 (index), 2 (middle), 3 (ring) or 4 (pinky). A double-line is the pair of strings in each course.</p>
@@ -362,8 +370,43 @@ const CHORDS = {
        fg:'<b>index</b> G-2nd · <b>middle</b> E-2nd · <b>ring</b> A-3rd · D open'},
   G7: {frets:[0,0,2,1], fingers:[0,0,2,1], notes:'G B D F', diff:'colour',
        fg:'<b>index</b> on E-string 1st · <b>middle</b> on A-string 2nd · G &amp; D open'},
+  Dm: {frets:[2,0,0,1], fingers:[2,0,0,1], notes:'D F A', diff:'easy',
+       fg:'<b>middle</b> on G-string 2nd · <b>index</b> on E-string 1st · D &amp; A open. Just D with a flatter 3rd.'},
+  E:  {frets:[1,2,2,0], fingers:[1,2,3,0], notes:'E G# B', diff:'core',
+       fg:'<b>index</b> G-string 1st · <b>middle</b> D-2 · <b>ring</b> A-2 · E open'},
+  F:  {frets:[2,3,3,1], fingers:[2,3,4,1], notes:'F A C', diff:'core',
+       fg:'<b>index</b> E-string 1st · <b>middle</b> G-2 · <b>ring</b> D-3 · <b>pinky</b> A-3 (or barre D &amp; A at 3)'},
+  Bm: {frets:[4,0,2,2], fingers:[4,0,1,1], notes:'B D F#', diff:'core',
+       fg:'<b>pinky</b> on G-string 4th · <b>index</b> barres A &amp; E at 2nd · D open. The key-of-D workhorse.'},
+  Fsm:{frets:[2,4,4,2], fingers:[1,3,4,2], notes:'F# A C#', diff:'spicy', label:'F#m',
+       fg:'<b>index</b> G-2 · <b>middle</b> E-2 · <b>ring &amp; pinky</b> barre D &amp; A at 4th. A reach — go slow.'},
+  E7: {frets:[1,0,2,0], fingers:[1,0,2,0], notes:'E G# B D', diff:'colour',
+       fg:'<b>index</b> on G-string 1st · <b>middle</b> on A-string 2nd · D &amp; E open. Lovely and easy.'},
+  B7: {frets:[4,1,0,2], fingers:[4,1,0,2], notes:'B D# F# A', diff:'spicy',
+       fg:'<b>ring</b> G-4 · <b>index</b> D-1 · <b>middle</b> E-2 · A open. The big lift back to Em.'},
+  A7: {frets:[2,2,4,3], fingers:[1,1,3,2], notes:'A C# E G', diff:'colour',
+       fg:'<b>index</b> barres G &amp; D at 2nd · <b>middle</b> E-3 · <b>ring</b> A-4'},
+  C7: {frets:[3,2,3,0], fingers:[2,1,3,0], notes:'C E Bb', diff:'colour',
+       fg:'<b>index</b> D-2 · <b>middle</b> G-3 · <b>ring</b> A-3 · E open'},
+  Gm: {frets:[0,0,1,3], fingers:[0,0,1,3], notes:'G Bb D', diff:'core',
+       fg:'<b>index</b> A-string 1st · <b>ring</b> E-string 3rd · G &amp; D open. G major with a flat 3rd.'},
+  Bb: {frets:[3,0,1,1], fingers:[3,0,1,1], notes:'Bb D F', diff:'colour',
+       fg:'<b>ring</b> G-3 · <b>index</b> barres A &amp; E at 1st · D open'},
+  Dsus4:{frets:[2,0,0,3], fingers:[1,0,0,3], notes:'D G A', diff:'colour', label:'Dsus4',
+       fg:'<b>index</b> G-2 · <b>ring</b> E-3 · D &amp; A open. D with the 3rd pushed up — it itches to fall back to D.'},
 };
-const CHORD_ORDER = ['Em','G','D','C','A','Am','D7','G7'];
+const CHORD_ORDER = ['Em','G','D','C','A','Am','Dm','E','F','Bm','Fsm','Gm','Bb','D7','G7','A7','C7','E7','B7','Dsus4'];
+
+/* Closed, movable CHOP voicings (no open strings) — for the percussive backbeat chop */
+const CHOP = {
+  G:{frets:[4,5,5,3],fin:[2,3,3,1]}, C:{frets:[5,5,3,3],fin:[2,2,1,1]},
+  D:{frets:[2,4,5,2],fin:[1,2,3,1]}, A:{frets:[2,2,4,5],fin:[1,1,2,3]},
+  E:{frets:[4,2,2,4],fin:[2,1,1,2]}, F:{frets:[2,3,3,1],fin:[2,3,3,1]},
+  Bb:{frets:[3,3,1,1],fin:[2,2,1,1]}, Em:{frets:[4,2,2,3],fin:[3,1,1,2]},
+  Am:{frets:[2,2,3,5],fin:[1,1,2,3]}, Dm:{frets:[2,3,5,5],fin:[1,2,3,3]},
+  Bm:{frets:[4,4,2,2],fin:[2,2,1,1]}, Fsm:{frets:[2,4,4,2],fin:[1,2,2,1]},
+  Gm:{frets:[3,5,5,3],fin:[1,2,2,1]},
+};
 
 /* ============================================================
    AUDIO ENGINE
@@ -382,6 +425,12 @@ function unlockAudio(){
   try{
     const b=c.createBuffer(1,1,22050);
     const s=c.createBufferSource(); s.buffer=b; s.connect(c.destination); s.start(0);
+  }catch(e){}
+  // iOS: play a silent looping element to switch the audio session to playback,
+  // so the ring/silent switch no longer mutes Web Audio
+  try{
+    const a=document.getElementById('silentUnlock');
+    if(a){ a.volume=0; const p=a.play(); if(p&&p.catch) p.catch(()=>{}); }
   }catch(e){}
   setTimeout(updateSnd,180);
 }
@@ -419,8 +468,23 @@ function strumChord(name, t=null, up=false, dur=0.9, gain=0.16){
     pluck(freqFor(s,frets[s]), t+idx*0.012, dur, gain);
   });
 }
-function click(t, accent=false){
-  const c=audio();
+function chuck(name, t=null, gain=0.16){
+  const c=audio(); t = t==null? c.currentTime : t;
+  // percussive noise burst
+  const dur=0.09;
+  const buf=c.createBuffer(1, Math.floor(c.sampleRate*dur), c.sampleRate);
+  const d=buf.getChannelData(0);
+  for(let i=0;i<d.length;i++){ d[i]=(Math.random()*2-1)*Math.pow(1-i/d.length,2); }
+  const src=c.createBufferSource(); src.buffer=buf;
+  const bp=c.createBiquadFilter(); bp.type='bandpass'; bp.frequency.value=2400; bp.Q.value=0.8;
+  const g=c.createGain(); g.gain.value=gain; src.connect(bp); bp.connect(g); g.connect(master); src.start(t);
+  // short damped chord stab using the chop voicing
+  if(name){
+    const fr=(CHOP[name]?CHOP[name].frets:CHORDS[name].frets);
+    [0,1,2,3].forEach(s=>{ pluck(freqFor(s,fr[s]), t+s*0.008, 0.12, gain*0.7); });
+  }
+}
+function click(t, accent=false){  const c=audio();
   const o=c.createOscillator(), g=c.createGain();
   o.type='square'; o.frequency.value=accent?2000:1300;
   g.gain.setValueAtTime(0.0001,t);
@@ -437,7 +501,9 @@ function tick(){ // soft strum body for guide ups/downs
    ============================================================ */
 function fretboardSVG(name, opts={}){
   const ch=CHORDS[name];
-  const frets=ch.frets, fingers=ch.fingers;
+  const useChop = opts.chop && CHOP[name];
+  const frets = useChop ? CHOP[name].frets : ch.frets;
+  const fingers = useChop ? CHOP[name].fin : ch.fingers;
   const maxFret=Math.max(4, ...frets);
   const nFrets=Math.max(4,maxFret);
   const W=170,H=40+nFrets*38+18;
@@ -492,20 +558,35 @@ document.querySelectorAll('.tab').forEach(t=>{
    LEARN
    ============================================================ */
 const grid=document.getElementById('chordGrid');
-CHORD_ORDER.forEach(name=>{
-  const ch=CHORDS[name];
-  const tile=document.createElement('div');
-  tile.className='chord-tile';
-  tile.innerHTML=`<span class="tag">${ch.diff}</span>
-    <div class="fb-name" style="font-size:24px">${name}</div>
-    <div class="fb-notes">${ch.notes}</div>
-    ${fretboardSVG(name)}
-    <div class="fingers">${ch.fg}</div>`;
-  tile.addEventListener('click',()=>{
-    resumeAudio(); strumChord(name);
-    tile.classList.add('ringing'); setTimeout(()=>tile.classList.remove('ringing'),700);
+function buildGrid(mode){
+  grid.innerHTML='';
+  const list = mode==='chop' ? CHORD_ORDER.filter(n=>CHOP[n]) : CHORD_ORDER;
+  list.forEach(name=>{
+    const ch=CHORDS[name];
+    const tile=document.createElement('div');
+    tile.className='chord-tile';
+    const cap = mode==='chop'
+      ? 'Closed shape — fret all four, strike, then instantly relax your grip to mute. Slide the whole shape to change key.'
+      : ch.fg;
+    tile.innerHTML=`<span class="tag">${mode==='chop'?'chop':ch.diff}</span>
+      <div class="fb-name" style="font-size:24px">${ch.label||name}</div>
+      <div class="fb-notes">${ch.notes}</div>
+      ${fretboardSVG(name,{chop:mode==='chop'})}
+      <div class="fingers">${cap}</div>`;
+    tile.addEventListener('click',()=>{
+      resumeAudio();
+      if(mode==='chop') chuck(name); else strumChord(name);
+      tile.classList.add('ringing'); setTimeout(()=>tile.classList.remove('ringing'),700);
+    });
+    grid.appendChild(tile);
   });
-  grid.appendChild(tile);
+}
+buildGrid('open');
+document.getElementById('shapeOpen').addEventListener('click',function(){
+  this.classList.add('on'); document.getElementById('shapeChop').classList.remove('on'); buildGrid('open');
+});
+document.getElementById('shapeChop').addEventListener('click',function(){
+  this.classList.add('on'); document.getElementById('shapeOpen').classList.remove('on'); buildGrid('chop');
 });
 
 /* ============================================================
@@ -527,7 +608,7 @@ function newQuiz(){
   qOpts.innerHTML='';
   arr.forEach(name=>{
     const b=document.createElement('button');
-    b.className='opt'; b.textContent=name;
+    b.className='opt'; b.textContent=CHORDS[name].label||name; b.dataset.k=name;
     b.addEventListener('click',()=>answerQuiz(b,name));
     qOpts.appendChild(b);
   });
@@ -541,7 +622,7 @@ function answerQuiz(btn,name){
     qScore+=10+qStreak*2; qStreak++; if(qStreak>qBest){qBest=qStreak;}
   }else{
     btn.classList.add('wrong'); qStreak=0;
-    buttons.forEach(b=>{ if(b.textContent===qAnswer) b.classList.add('correct'); });
+    buttons.forEach(b=>{ if(b.dataset.k===qAnswer) b.classList.add('correct'); });
     pluck(110,audio().currentTime,0.3,0.12);
   }
   buttons.forEach(b=>{ if(!b.classList.contains('correct')&&!b.classList.contains('wrong')) b.classList.add('dim'); });
@@ -571,6 +652,9 @@ const PATTERNS={
   boom:{name:'Boom-chuck',meter:4,sub:2,
     slots:[['d','1'],['','&'],['u','2'],['','&'],['d','3'],['','&'],['u','4'],['','&']],
     desc:'Bass-then-chop feel. Down on the beat, lighter up on the off — great for songs.'},
+  chop:{name:'Chop (2 &amp; 4)',meter:4,sub:2,
+    slots:[['','1'],['','&'],['x','2'],['','&'],['','3'],['','&'],['x','4'],['','&']],
+    desc:'The bluegrass chop: a short muted &#10005; stab on beats 2 and 4. Strike and instantly kill the ring. Use the closed Chop shapes from the Chords tab.'},
   jig:{name:'Jig 6/8',meter:6,sub:1,
     slots:[['d','1'],['u','2'],['d','3'],['d','4'],['u','5'],['d','6']],
     desc:'Six-eight lilt: DOWN-up-down, DOWN-up-down. The heartbeat of an Irish jig.'},
@@ -578,7 +662,7 @@ const PATTERNS={
     slots:[['d','1'],['d','2'],['d','3']],
     desc:'Three to a bar. Lean on beat 1, lighter on 2 and 3.'},
 };
-const PATTERN_ORDER=['downs4','dudu','pop','boom','jig','waltz'];
+const PATTERN_ORDER=['downs4','dudu','pop','boom','chop','jig','waltz'];
 
 let curPattern='pop';
 const patternPick=document.getElementById('patternPick');
@@ -596,9 +680,9 @@ function renderPattern(){
   p.slots.forEach((sl,i)=>{
     const d=document.createElement('div');
     const dir=sl[0];
-    d.className='slot'+(dir===''?' rest':'')+(dir==='d'?' arrow-d':'')+(dir==='u'?' arrow-u':'');
+    d.className='slot'+(dir===''?' rest':'')+(dir==='d'?' arrow-d':'')+(dir==='u'?' arrow-u':'')+(dir==='x'?' chop':'');
     d.dataset.i=i;
-    d.innerHTML=`<span class="beat">${sl[1]||''}</span>`;
+    d.innerHTML=`<span class="beat">${sl[1]||''}</span>`+(dir==='x'?'<span class="xmark">\u2715</span>':'');
     strumRow.appendChild(d);
   });
 }
@@ -653,7 +737,7 @@ function startStrum(){
         if(tMetro && pi%p.sub===0) click(nextTime, pi===0);
         if(sl[0]!==''){
           hitTimes.push({t:nextTime, idx:pi});
-          if(tGuide) strumChord(GUIDE_CHORD, nextTime, sl[0]==='u', 0.5, 0.10);
+          if(tGuide){ if(sl[0]==='x') chuck(GUIDE_CHORD, nextTime, 0.13); else strumChord(GUIDE_CHORD, nextTime, sl[0]==='u', 0.5, 0.10); }
         }
         scheduleVis(pi, nextTime, sl[0]!=='');
         slot++; nextTime+=slotDur;
@@ -709,7 +793,7 @@ function tapStrum(){
   const avg=Math.round(accSamples.reduce((a,b)=>a+b,0)/accSamples.length);
   document.getElementById('strumAcc').textContent=avg+'%';
   document.getElementById('strumMeter').style.width=avg+'%';
-  strumChord(GUIDE_CHORD,now,false,0.4,0.12);
+  if(curPattern==='chop') chuck(GUIDE_CHORD,now,0.14); else strumChord(GUIDE_CHORD,now,false,0.4,0.12);
 }
 pad.addEventListener('pointerdown',e=>{e.preventDefault();tapStrum();});
 
@@ -748,6 +832,9 @@ const SONGS=[
   {title:'Star of the County Down', meta:'Irish trad', lvl:3, bpm:88, pattern:'jig', meter:6,
    bars:[['Em',6],['D',6],['G',6],['Em',6],['Em',6],['D',6],['Em',6],['Em',6]],
    tip:'Another 6/8 beauty. Once the jig pattern is automatic, your left hand is free to change.'},
+  {title:'House of the Rising Sun', meta:'trad / The Animals · 6/8', lvl:3, bpm:74, pattern:'jig', meter:6,
+   bars:[['Am',6],['C',6],['D',6],['F',6],['Am',6],['C',6],['E',6],['E',6]],
+   tip:'A workout for your new F and E shapes. Let the rolling 6/8 carry it — gentle and even.'},
 ];
 
 const songPick=document.getElementById('songPick');
@@ -789,8 +876,9 @@ function renderSongStrum(){
   p.slots.forEach((sl,i)=>{
     const d=document.createElement('div');
     const dir=sl[0];
-    d.className='slot'+(dir===''?' rest':'')+(dir==='d'?' arrow-d':'')+(dir==='u'?' arrow-u':'');
+    d.className='slot'+(dir===''?' rest':'')+(dir==='d'?' arrow-d':'')+(dir==='u'?' arrow-u':'')+(dir==='x'?' chop':'');
     d.dataset.i=i; d.style.width='30px'; d.style.height='42px'; d.style.fontSize='17px';
+    if(dir==='x') d.innerHTML='<span class="xmark" style="font-size:17px">\u2715</span>';
     row.appendChild(d);
   });
 }
@@ -847,7 +935,7 @@ function startSong(){
         const sl=p.slots[pi];
         if(sMetro && inBar%p.sub===0) click(nextTime, inBar===0);
         if(sl[0]!==''){
-          if(sStrum) strumChord(bars[barIdx][0], nextTime, sl[0]==='u', sChords?0.7:0.45, sChords?0.14:0.07);
+          if(sStrum){ if(sl[0]==='x') chuck(bars[barIdx][0], nextTime, sChords?0.16:0.1); else strumChord(bars[barIdx][0], nextTime, sl[0]==='u', sChords?0.7:0.45, sChords?0.14:0.07); }
         }
         if(inBar===0 && sChords && !sStrum){ strumChord(bars[barIdx][0], nextTime, false, 0.9, 0.16); }
         songVisQueue.push({type:'play',t:nextTime,barIdx,pi,fire:sl[0]!=='',inBar});
